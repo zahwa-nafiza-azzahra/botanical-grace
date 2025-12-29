@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* New Aesthetic Palette */
+  --color-primary-50: #f2f7f5;
+  --color-primary-100: #e1ede6;
+  --color-primary-200: #c5dccf;
+  --color-primary-300: #9fc3b1;
+  --color-primary-400: #8faf9f;
+  /* Sage Green (Main) */
+  --color-primary-500: #6d9281;
+  --color-primary-600: #557567;
+  --color-primary-700: #465f54;
+  --color-primary-800: #3a4d45;
+  --color-primary-900: #31403a;
+  --color-primary-950: #1a2420;
+
+  --color-cream: #FAF8F3;
+  /* Soft Cream */
+  --color-sand: #E8E6D9;
+  --color-blush: #E6B8B7;
+  /* Accent Pink */
+  --color-charcoal: #2F2F2F;
+  /* Text Primary */
+  --color-muted: #6B7280;
+  /* Text Secondary */
+
+  --color-overlay: rgba(0, 0, 0, 0.35);
+
+  --font-display: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  /* Custom Utilities */
+  --shadow-soft: 0 20px 40px -10px rgba(0, 0, 0, 0.05);
+  --radius-card: 1.5rem;
+  /* 24px */
+
+  --animate-fade-in: fadeIn 1s ease-out;
+  --animate-slide-up: slideUp 1s ease-out;
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    0% {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-charcoal bg-cream;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display text-charcoal;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5dccf;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8faf9f;
+}
